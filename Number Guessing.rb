@@ -14,7 +14,7 @@ loop do
   elsif guess > target
     puts "Too high! Try again."
   else
-    puts "🎉 Congratulations! You guessed the number #{target} in #{attempts} attempts."
+    puts "🎉 Congratulations! You guessed the number #{target} in #{attempts} attempts.hii"
     break
   end
 end
